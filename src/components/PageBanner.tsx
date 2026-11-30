@@ -30,7 +30,7 @@ export function PageBanner({
         <div className="max-w-3xl">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#FED403]/40 bg-[#FED403]/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-[#FED403]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#FED403]" />
-            Brickz Construction
+            MyBricz Construction
           </div>
           <h1 className="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
             {title}

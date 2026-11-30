@@ -6,13 +6,15 @@ import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "Brickz — Smart Construction & Engineering",
-    template: "%s | Brickz Construction",
+    default: "MyBricz — Smart Construction & Engineering",
+    template: "%s | MyBricz Construction",
   },
   description:
     "Modern construction, architecture, civil engineering, and turnkey building solutions crafted with strength and precision.",
   icons: {
-    icon: "/images/brickz/fab.png",
+    icon: "/images/mybricz-favicon.svg",
+    shortcut: "/images/mybricz-favicon.svg",
+    apple: "/images/mybricz-favicon.svg",
   },
 };
 

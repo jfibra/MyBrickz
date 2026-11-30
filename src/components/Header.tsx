@@ -164,8 +164,8 @@ export function Header() {
           <Link href="/" className="flex items-center gap-2.5">
             <img
               src={SITE_INFO.logoDark}
-              alt="Brickz Construction"
-              className="h-10 w-auto object-contain"
+              alt="MyBricz Construction"
+              className="h-11 w-auto object-contain"
             />
           </Link>
 
@@ -267,8 +267,8 @@ export function Header() {
             <div className="flex items-center justify-between border-b border-white/10 pb-5">
               <img
                 src={SITE_INFO.footerLogo}
-                alt="Brickz"
-                className="h-9 w-auto object-contain"
+                alt="MyBricz Construction"
+                className="h-10 w-auto object-contain"
               />
               <button
                 type="button"

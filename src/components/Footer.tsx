@@ -72,12 +72,12 @@ export function Footer() {
             <Link href="/" className="inline-block">
               <img
                 src={SITE_INFO.footerLogo}
-                alt="Brickz Construction"
-                className="h-10 w-auto object-contain"
+                alt="MyBricz Construction"
+                className="h-11 w-auto object-contain"
               />
             </Link>
             <p className="mt-5 text-sm leading-relaxed text-neutral-400">
-              Brickz specializes in helping enterprises, developers, and public
+              MyBricz specializes in helping enterprises, developers, and public
               agencies deliver modern construction solutions built with strength
               and precision.
             </p>
@@ -182,7 +182,7 @@ export function Footer() {
 
         {/* Bottom Copyright */}
         <div className="mt-8 flex flex-col items-center justify-between gap-4 text-xs text-neutral-400 sm:flex-row">
-          <p>© 2026 Brickz Construction. All rights reserved.</p>
+          <p>© 2026 MyBricz Construction. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="/faq" className="transition hover:text-[#FED403]">
               FAQ

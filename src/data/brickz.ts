@@ -98,16 +98,16 @@ export interface IndustryItem {
 }
 
 export const SITE_INFO = {
-  name: "Brickz",
+  name: "MyBricz",
   tagline: "Smart Construction & Engineering",
   phone: "+2 747 642 3300",
-  email: "support@brickz.pro",
+  email: "support@mybricz.pro",
   hours: "Mon – Sat: 8:00 AM – 6:30 PM",
   address: "450 Lexington Ave, Suite 1200, New York, NY 10017",
-  logoDark: "/images/brickz/logo_001.png",
-  logoLight: "/images/brickz/logo_002.png",
-  footerLogo: "/images/brickz/footer-logo.png",
-  favicon: "/images/brickz/fab.png",
+  logoDark: "/images/mybricz-logo-dark.svg",
+  logoLight: "/images/mybricz-logo-light.svg",
+  footerLogo: "/images/mybricz-logo-light.svg",
+  favicon: "/images/mybricz-favicon.svg",
 };
 
 export const HERO_SLIDES = [
